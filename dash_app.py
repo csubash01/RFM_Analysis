@@ -3,9 +3,8 @@ import dash
 from dash import dcc, html, dash_table, Input, Output
 import plotly.express as px
 
-# Load your datasetcsv
-df = pd.read_csv('cust_segementation.csv')  # adjust path if needed
-
+# Load your dataset
+df = pd.read_csv('data/rfm_analysis.csv')  # adjust path if needed
 
 # Initialize Dash app
 app = dash.Dash('CUSTOMER_SEGMENTATION')
